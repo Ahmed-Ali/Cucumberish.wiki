@@ -1,4 +1,4 @@
-
+##@Everyone
 
 Cucumberish provides a native Objective-C API to implement steps defined in [Gherkin](https://github.com/Ahmed-Ali/Cucumberish/wiki/Gherkin) language.
 
@@ -16,9 +16,6 @@ Since **Cucumberish** is using the same [Feature](https://github.com/Ahmed-Ali/C
 
 
 ## In the wiki pages
-At the end of every wiki page you will find either @devs or @everyone
+At the beginning of every wiki page you will find either @devs or @everyone
 If you found @Dev, it means the content of this page will contain technical information that only devs can perform.
 If it is @Everyone, then it doesn't matter if you are developer or not you might find it useful.
-
-
-##@Everyone
