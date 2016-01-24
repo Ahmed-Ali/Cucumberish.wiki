@@ -50,5 +50,5 @@ Examples:
 
 The first row in the examples table, defines the variable name s
 All the rows after the first one defines the values that will be used.
-For the above example, the scenario outline will be executed 3 times; where the first time the "<FriendName>" will be replaced by "Friend 1" and "<FreindEmail>" will be replaced by "Email 1".  And same will happen for the rest of the rows.
+For the above example, the scenario outline will be executed 3 times; where the first time the "<FriendName>" will be replaced by "Friend 1" and "<FreindEmail>" will be replaced by "Email 1".  And the same will happen for the rest of the rows.
 
