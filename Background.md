@@ -1,3 +1,4 @@
+##@Everyone
 # Background
 
 Background is a small scenario that will be executed before each other scenario in the feature.
