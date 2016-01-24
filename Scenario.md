@@ -37,7 +37,7 @@ However, a scenario outline on its own does nothing; it is just an outline. It n
 
 #Examples
 
-In order to get your scenario to run you provide the examples as the following
+In order to get your scenario outline to run you provide the examples as the following
 
 ```Gherking
 Examples:
@@ -48,7 +48,26 @@ Examples:
 
 ```
 
+
 The first row in the examples table, defines the variable name s
 All the rows after the first one defines the values that will be used.
 For the above example, the scenario outline will be executed 3 times; where the first time the "<FriendName>" will be replaced by "Friend 1" and "<FreindEmail>" will be replaced by "Email 1".  And the same will happen for the rest of the rows.
 
+Important to note that the examples must come after the scenario outline directly. So the final definition will look like this.
+
+```Gherkin
+Scenario Outline: Invite a friend
+    Given I am logged in as "Ahmed"
+    And I am on "home" screen
+    When I tap "invite" button
+    Then I write "<FriendEmail>" into the "Email" field
+    And I write "<FriendName>" into the "Name" field
+    And I tap "Invite Friend" button
+    Then I should see "<FriendName> Invited" message
+
+Examples:
+    | FriendName | FriendEmail |
+    |  Friend 1  |   Email 1   |
+    |  Friend 2  |   Email 2   |
+    |  Friend 3  |   Email 3   |
+```
