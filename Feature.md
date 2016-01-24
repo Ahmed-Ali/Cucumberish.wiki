@@ -5,7 +5,7 @@ In **Cucumberish** each .feature file can contain only one Feature.
 
 However, a Feature can contain one [Background](https://github.com/Ahmed-Ali/Cucumberish/wiki/Background), one or more [Scenario](https://github.com/Ahmed-Ali/Cucumberish/wiki/Scenario), one or more [Scenario Outline](https://github.com/Ahmed-Ali/Cucumberish/wiki/Scenario#scenario-outline) and their corresponding [Examples](https://github.com/Ahmed-Ali/Cucumberish/wiki/Scenario#examples).
 
-### Extensive Example
+### Example
 
 ```
 Feature: Booking
