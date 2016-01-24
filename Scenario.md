@@ -1,3 +1,5 @@
+##@Everyone
+
 # Scenario
 A scenario defines a set of steps in a specific order and your app is supposed to be able to perform these steps.
 Any step that fails, the whole scenario considered to be failed. When such a failure happens, Cucumberish will instruct Xcode to highlight the step that failed in your .feature file and show you a message that clarify why this step failed.
@@ -50,4 +52,3 @@ The first row in the examples table, defines the variable name s
 All the rows after the first one defines the values that will be used.
 For the above example, the scenario outline will be executed 3 times; where the first time the "<FriendName>" will be replaced by "Friend 1" and "<FreindEmail>" will be replaced by "Email 1". And same will happen for the rest of the rows.
 
-###Everyone
