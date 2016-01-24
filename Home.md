@@ -13,3 +13,9 @@ Why the name Cucumberish?
 However, all the previous attempts to bring Gherkin into iOS was done by using Ruby implementation of Cucumber and then introduce intermediate layers to do the bridge between iOS and Ruby. 
 
 Since **Cucumberish** is using the same [Feature](https://github.com/Ahmed-Ali/Cucumberish/wiki/Feature) definition language as Cucumber, but its implementation is not Ruby at all, thus it is named *Cucumber***ish**
+
+
+## In the wiki pages
+At the end of every wiki page you will find either @devs or @everyone
+If you found @dev, it means the content of this page will contain technical information that only devs can perform.
+If it is @everyone, then it doesn't matter if you are developer or not you might find it useful.
