@@ -17,5 +17,5 @@ Since **Cucumberish** is using the same [Feature](https://github.com/Ahmed-Ali/C
 
 ## In the wiki pages
 At the beginning of every wiki page you will find either @devs or @everyone
-If you found @Dev, it means the content of this page will contain technical information that only devs can perform.
-If it is @Everyone, then it doesn't matter if you are developer or not you might find it useful.
+If you found @Dev, it means the content of this page (or the following part of the page) will contain technical information that only developers can perform.
+If it is @Everyone, then it doesn't matter if you are a developer or not.
