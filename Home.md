@@ -12,7 +12,7 @@ Why the name Cucumberish?
 
 However, all the previous attempts to bring Gherkin into iOS was done by using Ruby implementation of Cucumber and then introduce intermediate layers to do the bridge between iOS and Ruby. 
 
-Since **Cucumberish** is using the same [Feature](https://github.com/Ahmed-Ali/Cucumberish/wiki/Feature) definition language as Cucumber, but its implementation is not Ruby at all, thus it is named *Cucumber***ish**
+Since **Cucumberish** is the first to introduce real native implementation of Cucumber it can be considered a Cucumber for iOS; but as this being written there is no official relation between this implementation and the original team behind Cucumber, we decided to make it *Cucumber***ish**
 
 
 ## In the wiki pages
