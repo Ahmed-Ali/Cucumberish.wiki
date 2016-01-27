@@ -1,6 +1,6 @@
 ##@Everyone
 
-In your step you can pass a table of data instead. For example:
+In your step you can pass a table of data. For example:
 
 ```Gherkin
 Given the following accounts exist:
