@@ -1,0 +1,6 @@
+- v0.0.3
+    - Minor fix for loading Gherking language resource with cocoapods
+- v0.0.2
+    - Minor changes in podspec file and the example project scheme
+- v0.0.1 is the very first initial release of Cucumberish
+    - See the features list to know what is there.
