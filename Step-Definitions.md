@@ -150,4 +150,5 @@ func SThrowCucumberishException(reason : String);
 - Heavily detailed general regular expression reference: http://www.regular-expressions.info
 - After you become familiar with the basics, you can keep this [cheat sheet](http://www.cheatography.com/davechild/cheat-sheets/regular-expressions/) in your pocket.
 - One important note about regex in Objective-C and Swift; when writing special regex characters like \s, you will have to duplicate the slash, so it ends up like that \\\\s.
-- If you are interested in more about regex details implementation in the Foundation framework, [Apple documentation](https://developer.apple.com/library/ios/documentation/Foundation/Reference/NSRegularExpression_Class/) is your best friend.
+- Also in Cocoa and Cocoatouch regular expression string does not need boundaries; which in short means you do not need to put the regular expression string between two slashes or between any other symbols.
+- If you are interested to know more about regex details and implementation in the Foundation framework, [Apple documentation](https://developer.apple.com/library/ios/documentation/Foundation/Reference/NSRegularExpression_Class/) is your best friend.
