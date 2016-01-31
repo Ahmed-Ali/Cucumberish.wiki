@@ -15,7 +15,7 @@ However, all the previous attempts to bring Gherkin into iOS was done by using R
 Since **Cucumberish** is the first to introduce real native implementation of Cucumber it can be considered a Cucumber for iOS; but as this being written there is no official relation between this implementation and the original team behind Cucumber, we decided to make it *Cucumber***ish**
 
 
-## In the wiki pages
+## Target audience
 At the beginning of every wiki page you will find either **@Dev** or **@Everyone**
 If you found **@Dev**, it means the content of this page (or the following part of the page) will contain technical information that only developers can perform.
 If it is **@Everyone**, then it doesn't matter if you are a developer or not.
