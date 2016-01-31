@@ -1,3 +1,5 @@
+- v0.0.4
+    - Updated the Feature names and Scenario names to appear as is in Xcode Test Navigator instead of camel case.
 - v0.0.3
     - Minor fix for loading Gherking language resource with cocoapods
 - v0.0.2
