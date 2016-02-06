@@ -1,3 +1,7 @@
+- v0.0.5
+    - Added test cases to test Cucumberish framework behaviour
+- v0.0.4.1
+    - Contains no code changes, only configuration changes related to cocoapods   
 - v0.0.4
     - Updated the Feature names and Scenario names to appear as is in Xcode Test Navigator instead of camel case.
 - v0.0.3
