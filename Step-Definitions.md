@@ -67,7 +67,7 @@ Given(@"the app is running", ^void(NSArray *args, id userInfo) {
 Will match only the step "Given the app is running", but not "When the app is running".
 
 However, sometime you may want to define a step once and use it in different contexts.
-Let's say you have the following method definition:
+Let's say you have the following step definition:
 ```Objective-C
 When(@"I write \"(.*)\" into the \"(.*)\" field", ^void(NSArray *args, id userInfo) {
     //Implementation body goes here
