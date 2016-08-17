@@ -7,7 +7,7 @@ A Given steps describe the initial state of your application in order to perform
 Syntactly, you can have more than one Given step; however, for better readability, it is recommended to use And or But for additional Given steps.
 
 ### When
-When steps usually describe a specific action, event or a cause; that's, something that causes something else to happen.
+When steps usually describe a specific action, event or a cause; that's it, something that causes something else to happen.
 The ideal scenario should only have a single When step; having more meaning you might need to consider splitting it into more than one scenario.
 
 ### Then
