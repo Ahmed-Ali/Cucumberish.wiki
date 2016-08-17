@@ -1,6 +1,6 @@
 ##@Everyone
 
-A step typically starts with Given, When or Then. If there are multiple Given or When steps underneath each other, you can use And or But. Syntactly any step should start with one of these five keywords, but there is no grammar validation for them. So it is up to you to use them wisely in a way the fits best with your scenario's description.
+A step typically starts with Given, When or Then. If there are multiple Given or When steps underneath each other, you can use And or But. Syntactly any step should start with one of these five keywords, but there is no grammar validation for them. So it is up to you to use them wisely in a way that fits best with your scenario's description.
 
 ### Given
 A Given steps describe the initial state of your application in order to perform the scenario.
