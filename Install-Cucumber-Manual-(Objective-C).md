@@ -12,7 +12,7 @@ Inside this folder, you will create the .feature files which will contain your t
 
 5. In your test target project navigator, replace the content of the auto-created test case file with the following:
 
-```Objective-C
+    ```Objective-C
 
             #import "Cucumberish.h"
             __attribute__((constructor))
@@ -35,8 +35,8 @@ Inside this folder, you will create the .feature files which will contain your t
 		
                 [Cucumberish executeFeaturesInDirectory:@"Features" fromBundle:bundle includeTags:nil excludeTags:nil];
             }
-```
+    ```
 
-6. Only in case the name of folder that contains your test target files is different than the test target name, set the value of the Cucumberish property testTargetFolderName to the correct folder name.
+6. Only in case the name of folder that contains your test target files is different than the test target name, set the value of the Cucumberish property testTargetFolderName to the correct folder name before calling the execute method.
 
 That's it!
