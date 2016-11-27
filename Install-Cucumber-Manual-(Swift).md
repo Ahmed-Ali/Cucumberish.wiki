@@ -19,13 +19,13 @@ Inside this folder, you will create the .feature files which will contain your t
                 {
                     //Using XCUIApplication only available in XCUI test targets not the normal Unit test targets.
                     var application : XCUIApplication!
-                    //A closure that will be executed just before executing any of your features
+                    //A closure that will be executed only before executing any of your features
                     beforeStart { () -> Void in
-                        application = XCUIApplication()
+                        //Any global initialization can go here
                     }
                     //A Given step definition
                     Given("the app is running") { (args, userInfo) -> Void in
-                        application.launch()
+                        
                     }
                     //Another step definition
                     And("all data cleared") { (args, userInfo) -> Void in
