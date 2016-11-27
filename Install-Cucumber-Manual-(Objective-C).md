@@ -10,9 +10,8 @@
 ![Features Folder as Folder not a Group](https://cloud.githubusercontent.com/assets/5157350/12533357/f7a94448-c22d-11e5-904a-1c353a76d604.png)
 Inside this folder, you will create the .feature files which will contain your test features and scenarios.
 
-6. In your test target project navigator, replace the content of the auto-created test case file with the following:
-        - When you create a test target, Xcode creates a test case file for you. Open this file and replace its content with the following:
-        
+5. In your test target project navigator, replace the content of the auto-created test case file with the following:
+
             ```Objective-C
             #import "Cucumberish.h"
             __attribute__((constructor))
@@ -37,6 +36,6 @@ Inside this folder, you will create the .feature files which will contain your t
             }
             ``` 
 
-7. Only in case the name of folder that contains your test target files is different than the test target name, set the value of the Cucumberish property testTargetFolderName to the correct folder name.
+6. Only in case the name of folder that contains your test target files is different than the test target name, set the value of the Cucumberish property testTargetFolderName to the correct folder name.
 
 That's it!
