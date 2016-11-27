@@ -64,6 +64,6 @@ Inside this folder, you will create the .feature files which will contain your t
         #import "Cucumberish.h"
      ```
 	    
-4. Only in case the name of folder that contains your test target files is different than the test target name, set the value of the Cucumberish property testTargetFolderName to the correct folder name before calling the execute method.
+11. Only in case the name of folder that contains your test target files is different than the test target name, set the value of the Cucumberish property testTargetFolderName to the correct folder name before calling the execute method.
 
 And you are ready to get started!
