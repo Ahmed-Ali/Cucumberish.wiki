@@ -6,8 +6,9 @@ Inside this folder, you will create the .feature files which will contain your t
     ```Swift
             import Foundation
             import Cucumberish
-            class CucumberishInitializer: NSObject {
-                class func CucumberishSwiftInit()
+
+            public class CucumberishInitializer: NSObject {
+                public class func CucumberishSwiftInit()
                 {
                     //Using XCUIApplication only available in XCUI test targets not the normal Unit test targets.
                     var application : XCUIApplication!
@@ -39,6 +40,7 @@ Inside this folder, you will create the .feature files which will contain your t
     ```Objective-C
             //Replace CucumberishExampleUITests with the name of your swift test target
             #import "CucumberishExampleUITests-Swift.h"
+
             __attribute__((constructor))
             void CucumberishInit()
             {
