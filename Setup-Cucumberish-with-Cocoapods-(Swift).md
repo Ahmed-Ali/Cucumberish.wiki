@@ -1,8 +1,10 @@
-1. Go to your test target folder and create a subfolder. Let's call it **Features**.
-2. Add this folder to your test target in Xcode and choose *Create folder references*.
+1. Make sure **Define Modules** Build Setting is set to **Yes** for your test target:
+![Define modules build setting set to Yes](https://user-images.githubusercontent.com/1162441/29366001-0f600c52-8299-11e7-8e47-3edb853d0bfd.png)
+2. Go to your test target folder and create a subfolder. Let's call it **Features**.
+3. Add this folder to your test target in Xcode and choose *Create folder references*.
 ![Features Folder as Folder not a Group](https://cloud.githubusercontent.com/assets/5157350/12533357/f7a94448-c22d-11e5-904a-1c353a76d604.png)
 Inside this folder, you will create the .feature files which will contain your test features and scenarios.
-3. Replace the content of the auto-created test case file with the following:
+4. Replace the content of the auto-created test case file with the following:
     ```Swift
             import Foundation
             import Cucumberish
