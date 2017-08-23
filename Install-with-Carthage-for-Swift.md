@@ -11,7 +11,7 @@
     ```
     SRC_ROOT=@\"$(SRCROOT)\"
     ```
-5. Make sure **Define Modules** Build Setting is set to **Yes** for your test target:
+5. Make sure **Defines Module** Build Setting is set to **Yes** for your test target:
 ![Define modules build setting set to Yes](https://user-images.githubusercontent.com/1162441/29366001-0f600c52-8299-11e7-8e47-3edb853d0bfd.png)  
 6. Go to your test target folder and create a subfolder. Let's call it **Features**.
 7. Add this folder to your test target in Xcode and choose *Create folder references*.
