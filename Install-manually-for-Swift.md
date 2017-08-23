@@ -4,13 +4,14 @@
     ```
     SRC_ROOT=@\"$(SRCROOT)\"
     ```
-   
-3. Go to your test target folder and create a subfolder. Let's call it **Features**.
-4. Add this folder to your test target in Xcode and choose *Create folder references*.
+3. Make sure **Define Modules** Build Setting is set to **Yes** for your test target:
+![Define modules build setting set to Yes](https://user-images.githubusercontent.com/1162441/29366001-0f600c52-8299-11e7-8e47-3edb853d0bfd.png)  
+4. Go to your test target folder and create a subfolder. Let's call it **Features**.
+5. Add this folder to your test target in Xcode and choose *Create folder references*.
 ![Features Folder as Folder not a Group](https://cloud.githubusercontent.com/assets/5157350/12533357/f7a94448-c22d-11e5-904a-1c353a76d604.png)
 Inside this folder, you will create the .feature files which will contain your test features and scenarios.
 
-5. Replace the content of the auto-created test case file with the following:
+6. Replace the content of the auto-created test case file with the following:
 
     ```Swift
             import Foundation
@@ -41,8 +42,8 @@ Inside this folder, you will create the .feature files which will contain your t
             }
     ```
 
-6. Create a new Objective-C .m file
-7. Replace the contents of this file with the following:
+7. Create a new Objective-C .m file
+8. Replace the contents of this file with the following:
             
     ```Objective-C
             //Replace CucumberishExampleUITests with the name of your swift test target
@@ -53,17 +54,17 @@ Inside this folder, you will create the .feature files which will contain your t
                 [CucumberishInitializer CucumberishSwiftInit];
             }
     ```
-8. Create a bridge file and name it (just an example) bridging-header.h and save it in the folder of that test target.
-9. Open the test target Build Settings and set the value of "Objective-C Bridging Header" to be
+9. Create a bridge file and name it (just an example) bridging-header.h and save it in the folder of that test target.
+10. Open the test target Build Settings and set the value of "Objective-C Bridging Header" to be
     ```
 	${SRCROOT}/${TARGET_NAME}/bridging-header.h
     ```
-10. In the bridge header you just created, add the following import:
+11. In the bridge header you just created, add the following import:
 	   
     ```Objective-C
         #import "Cucumberish.h"
      ```
 	    
-11. Only in case the name of folder that contains your test target files is different than the test target name, set the value of the Cucumberish property testTargetFolderName to the correct folder name before calling the execute method.
+12. Only in case the name of folder that contains your test target files is different than the test target name, set the value of the Cucumberish property testTargetFolderName to the correct folder name before calling the execute method.
 
 And you are ready to get started!
