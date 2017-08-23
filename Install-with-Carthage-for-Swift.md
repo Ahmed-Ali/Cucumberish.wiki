@@ -11,13 +11,14 @@
     ```
     SRC_ROOT=@\"$(SRCROOT)\"
     ```
-   
-5. Go to your test target folder and create a subfolder. Let's call it **Features**.
-6. Add this folder to your test target in Xcode and choose *Create folder references*.
+5. Make sure **Define Modules** Build Setting is set to **Yes** for your test target:
+![Define modules build setting set to Yes](https://user-images.githubusercontent.com/1162441/29366001-0f600c52-8299-11e7-8e47-3edb853d0bfd.png)  
+6. Go to your test target folder and create a subfolder. Let's call it **Features**.
+7. Add this folder to your test target in Xcode and choose *Create folder references*.
 ![Features Folder as Folder not a Group](https://cloud.githubusercontent.com/assets/5157350/12533357/f7a94448-c22d-11e5-904a-1c353a76d604.png)
 Inside this folder, you will create the .feature files which will contain your test features and scenarios.
 
-7. Replace the content of the auto-created test case file with the following:
+8. Replace the content of the auto-created test case file with the following:
 
     ```Swift
             import Foundation
@@ -35,8 +36,8 @@ Inside this folder, you will create the .feature files which will contain your t
             }
     ```
 
-6. Create a new Objective-C .m file
-7. Replace the contents of this file with the following:
+9. Create a new Objective-C .m file
+10. Replace the contents of this file with the following:
             
     ```Objective-C
             //Replace CucumberishExampleUITests with the name of your swift test target
@@ -49,6 +50,6 @@ Inside this folder, you will create the .feature files which will contain your t
             }
     ```
 
-8. Only in case the name of folder that contains your test target files is different than the test target name, set the value of the Cucumberish property testTargetFolderName to the correct folder name before calling the execute method.
+11. Only in case the name of folder that contains your test target files is different than the test target name, set the value of the Cucumberish property testTargetFolderName to the correct folder name before calling the execute method.
 
 And you are ready to get started!
